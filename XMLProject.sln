@@ -1,6 +1,8 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "XMLProject", "XMLProject.csproj", "{CC426D30-E822-467C-A1EE-01B0AE6F649D}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "XMLProject", "XMLProject\XMLProject.csproj", "{CC426D30-E822-467C-A1EE-01B0AE6F649D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "XMLProject.Tests", "XMLProject.Tests\XMLProject.Tests.csproj", "{0780A0CA-3272-449D-A463-A27505042B2D}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -12,5 +14,9 @@ Global
 		{CC426D30-E822-467C-A1EE-01B0AE6F649D}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{CC426D30-E822-467C-A1EE-01B0AE6F649D}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{CC426D30-E822-467C-A1EE-01B0AE6F649D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0780A0CA-3272-449D-A463-A27505042B2D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0780A0CA-3272-449D-A463-A27505042B2D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0780A0CA-3272-449D-A463-A27505042B2D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0780A0CA-3272-449D-A463-A27505042B2D}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
