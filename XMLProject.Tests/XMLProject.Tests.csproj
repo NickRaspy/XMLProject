@@ -21,7 +21,6 @@
     </ItemGroup>
 
     <ItemGroup>
-      <ProjectReference Include="..\XMLProject.csproj" />
       <ProjectReference Include="..\XMLProject\XMLProject.csproj" />
     </ItemGroup>
 
