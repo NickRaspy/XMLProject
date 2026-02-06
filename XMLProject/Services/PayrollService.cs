@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.IO;
 using System.Linq;
 using System.Xml.Linq;
 using XMLProject.Models;
@@ -11,6 +12,7 @@ namespace XMLProject.Services
         decimal UpdatePayTotal(string payXmlPath);
         IDictionary<string, decimal> AggregateByMonth(string payXmlPath);
         IEnumerable<EmployeeDto> ReadEmployees(string employeesXmlPath);
+        void AddItemToPay(string payXmlPath, string name, string surname, string amount, string mount);
     }
 
     public class PayrollService(IParser parser) : IPayrollService
@@ -84,6 +86,23 @@ namespace XMLProject.Services
                 
                 yield return new EmployeeDto(name, surname, total, salaries);
             }
+        }
+
+        public void AddItemToPay(string payXmlPath, string name, string surname, string amount, string mount)
+        {
+            var fullPath = Path.GetFullPath(payXmlPath);
+            var doc = XDocument.Load(fullPath);
+            var root = doc.Root ?? new XElement(PayElement);
+            if (doc.Root == null) doc.Add(root);
+
+            var amountValue = parser.Parse(amount);
+            var item = new XElement(ItemElement,
+                new XAttribute(NameAttribute, name ?? string.Empty),
+                new XAttribute(SurnameAttribute, surname ?? string.Empty),
+                new XAttribute(AmountAttribute, parser.Format(amountValue)),
+                new XAttribute(MountAttribute, mount ?? string.Empty));
+            root.Add(item);
+            doc.Save(fullPath);
         }
 
         private static string GetItemMonth(XElement item)

@@ -9,16 +9,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="7d36aac3-98ad-4e7a-a3d4-f00f725b7f57" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/XMLProject/Services/FileDialogService.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.XMLProject/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.XMLProject/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/XMLProject.Tests/XMLProject.Tests.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/XMLProject.Tests/XMLProject.Tests.csproj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/XMLProject.sln.DotSettings.user" beforeDir="false" afterPath="$PROJECT_DIR$/XMLProject.sln.DotSettings.user" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/XMLProject/App.xaml.cs" beforeDir="false" afterPath="$PROJECT_DIR$/XMLProject/App.xaml.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/XMLProject/Data/Data1.xml" beforeDir="false" afterPath="$PROJECT_DIR$/XMLProject/Data/Data1.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/XMLProject/Data/Data2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/XMLProject/Data/Data2.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/XMLProject.Tests/PayrollServiceTests.cs" beforeDir="false" afterPath="$PROJECT_DIR$/XMLProject.Tests/PayrollServiceTests.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/XMLProject/MainWindow.xaml" beforeDir="false" afterPath="$PROJECT_DIR$/XMLProject/MainWindow.xaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/XMLProject/MainWindow.xaml.cs" beforeDir="false" afterPath="$PROJECT_DIR$/XMLProject/MainWindow.xaml.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/XMLProject/XMLProject.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/XMLProject/XMLProject.csproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/XMLProject/Services/PayrollService.cs" beforeDir="false" afterPath="$PROJECT_DIR$/XMLProject/Services/PayrollService.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/XMLProject/ViewModel/MainViewModel.cs" beforeDir="false" afterPath="$PROJECT_DIR$/XMLProject/ViewModel/MainViewModel.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -36,6 +31,7 @@
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/SourcesCache/cab54c7c1f8d9b3da5f7878e39faba52467f16d0899a2c4b10086cb2ef73f2b/WaitHandle.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/XMLProject.Tests/AmountParserTests.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/XMLProject.Tests/PayrollServiceTests.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="mock://F:/С#/XMLProject/XMLProject/App.xaml.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/XMLProject/Services/FileDialogService.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/XMLProject/ViewModel/MainViewModel.cs" root0="FORCE_HIGHLIGHTING" />
   </component>
@@ -51,24 +47,24 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    ".NET Project.XMLProject.Tests.executor": "Run",
-    ".NET Project.XMLProject.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "master",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "RiderNUnitUnitTestingPageId",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;.NET Project.XMLProject.Tests.executor&quot;: &quot;Run&quot;,
+    &quot;.NET Project.XMLProject.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;RiderNUnitUnitTestingPageId&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager" selected=".NET Project.XMLProject">
     <configuration name="XMLProject" type="DotNetProject" factoryName=".NET Project">
       <option name="EXE_PATH" value="$PROJECT_DIR$/XMLProject/bin/Debug/net9.0-windows/XMLProject.dll" />
@@ -129,7 +125,7 @@
       <workItem from="1770111254312" duration="10571000" />
       <workItem from="1770128134009" duration="9410000" />
       <workItem from="1770151428808" duration="4632000" />
-      <workItem from="1770301098921" duration="16248000" />
+      <workItem from="1770301098921" duration="18392000" />
     </task>
     <task id="LOCAL-00001" summary="xlst + simple bat to run it">
       <option name="closed" value="true" />
@@ -147,7 +143,15 @@
       <option name="project" value="LOCAL" />
       <updated>1770158389298</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="MVVM + DI + dialog stuff">
+      <option name="closed" value="true" />
+      <created>1770328390314</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1770328390314</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -159,7 +163,8 @@
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
     <MESSAGE value="xlst + simple bat to run it" />
     <MESSAGE value="project rescruct + xlst conversion services and models + tests" />
-    <option name="LAST_COMMIT_MESSAGE" value="project rescruct + xlst conversion services and models + tests" />
+    <MESSAGE value="MVVM + DI + dialog stuff" />
+    <option name="LAST_COMMIT_MESSAGE" value="MVVM + DI + dialog stuff" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
